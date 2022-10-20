@@ -44,13 +44,10 @@
 
   |페이지|기능|API URL|Method|Request(요청)|Response(응답)|
   |------|------|------|------|------|------|
-  |메인|-|home/|GET|-|-|
-  |회원가입|-|signup/|GET,POST|-|-|
-  |로그인|login/||POST|-|-|
-  |검색결과|검색 결과 조회|output/|GET|이미지에서 추출한 검색어|구글 검색 결과|
-  |검색결과|검색 정확도 설문 참여|output/|POST|설문 결과 (Yes/No)|Yes: 설문 결과 조회 페이지로 이동, No: 재검색 페이지로 이동|
-  |재검색|검색어를 입력하여 재검색|except/|POST|검색어|구글 검색 결과|
-  |정확도 설문 결과|검색 정확도 설문 결과 조회|graph/|GET|-|검색 정확도 설문 결과 그래프|
+  |로그인|login|login/||POST|-|-|
+  |회원가입|singup|signup/|GET,POST|-|-|
+  |메인|images 업로드,|home/|GET,POST|-|-|
+  
 
 
   ***
@@ -64,21 +61,17 @@
 
 
 
-  * 결과값이 틀렸을 시 
+  * erd
 
   ![image](https://ifh.cc/g/fZOnoo.png)
 
 
 
-  * 정확도 비교 그래프
+
 
 
   ***
 
-
-  ### ERD
-    
-    ![image](https://ifh.cc/g/fZOnoo.png)
 
 
 
